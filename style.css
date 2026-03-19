@@ -1,0 +1,41 @@
+/* Simple styling for Post Manager */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 20px;
+  background: linear-gradient(135deg, #f0f4ff, #e0e7ff);
+  color: #333;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+#post-form, #posts {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#postList .post-item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background: #fff;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  margin-top: 5px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #2980b9;
+}

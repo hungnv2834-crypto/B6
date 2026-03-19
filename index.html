@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Manager</title>
+  <!-- Axios CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <!-- FileSaver CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/file-saver/dist/FileSaver.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Post Manager</h1>
+  <section id="post-form">
+    <h2>Add New Post</h2>
+    <input type="text" id="title" placeholder="Title" />
+    <textarea id="body" placeholder="Body"></textarea>
+    <button id="addBtn">Add Post</button>
+  </section>
+
+  <section id="posts">
+    <h2>Posts</h2>
+    <div id="postList"></div>
+  </section>
+
+  <button id="downloadBtn">Download CSV</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
